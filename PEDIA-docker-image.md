@@ -5,6 +5,8 @@ Build: v1.0.0 on commit master:24bf96eeebe3eec1fe6b1a529560ece5949df12c
 
 ## PEDIA data setup
 Download the metadata from the following link. **Requirement: at least 14GB for metadata.**
+[PEDIA metadata v1.2 (11G)](https://uni-bonn.sciebo.de/s/7rIvJo1kd99xYpz)
+MD5Sum: 4a58ea6f1d36454f5cbf000eedf5de92
 
 ### Sample data
 There is a demo sample in data/tests/124.json and data/tests/124.vcf.gz. You could use the following command to test it.
