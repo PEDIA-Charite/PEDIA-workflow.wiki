@@ -1,5 +1,6 @@
 ## PEDIA docker image
 [https://hub.docker.com/repository/docker/la60312/pedia](https://hub.docker.com/repository/docker/la60312/pedia)
+
 Build: v1.0.0 on commit master:24bf96eeebe3eec1fe6b1a529560ece5949df12c
 
 ## PEDIA data setup
@@ -23,7 +24,9 @@ There is a demo sample in data/tests/124.json and data/tests/124.vcf.gz. You cou
 * `-o` path of output
 * `--phenobot-format` (Please remember to use this flag if your data is from PhenoBot)
 
-```docker run -i -t -v /data2/project/data:/app/data la60312/pedia -s data/tests/124.json -v data/tests/124.vcf.gz -o data/output --phenobot-format```
+```
+docker run -i -t -v /data2/project/data:/app/data la60312/pedia -s data/tests/124.json -v data/tests/124.vcf.gz -o data/output --phenobot-format
+```
 
 ## Results
 You will find the results in data/output/results/124/ folder. The PEDIA score could be found in 124.csv file.
