@@ -13,6 +13,12 @@
   * [Results](#results)
 
 ## General Information
+It requires the **Key and Secret** to fetch the gestalt score and patient data from
+face2gene platform. Therefore, you are not able to run the PEDIA-workflow without the Key and Secret.
+However, we provide the PEDIA datasets which is described in PEDIA paper. You could run the pipeline
+by downloading the datasets from [pedia-study.org](https://pedia-study.org/pedia_services/download)
+on the test case below.
+
 ### Requirment
    * python version >= 3.6
    * miniconda
