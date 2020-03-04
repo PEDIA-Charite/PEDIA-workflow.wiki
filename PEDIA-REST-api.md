@@ -55,7 +55,8 @@ Authorization: Bearer {token you received}
   },
   "posting_user": {
     "userDisplayName": "Your Name",
-    "userEmail": "YourEmail"
+    "userEmail": "YourEmail",
+    "userInstitution": "Your institution"
   }
   "case_id": "123",
   "user_selected": {
@@ -246,6 +247,7 @@ Authorization: Bearer {token you received}
 file: your vcf file
 case_id: case id in the JSON data you send
 lab_id: lab id in the JSON data you send
+sample_index: the index of sample you would like to analyze in multi_vcf, default: 0
 ```
 ### Response
 
