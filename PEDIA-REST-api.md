@@ -36,118 +36,176 @@ Authorization: Bearer {token you received}
 
 # Body
 # Please send the data in the following format.
+# The following is the example of data you will receive from PhenoBot
 # If you want to use the exact format from PhenoBot, please contact us.
 {
-  "case_data": {
-    "case_id": "123",
-    "selected_syndromes": [],
-    "selected_features": [
-      {
-        "is_present": "1",
-        "feature": {
-          "feature_name": "Hypertelorism",
-          "hpo_id": "316",
-          "hpo_full_id": "HP:0000316"
-        }
-      },
-      {
-        "is_present": "1",
-        "feature": {
-          "feature_name": "Global developmental delay",
-          "hpo_id": "1263",
-          "hpo_full_id": "HP:0001263"
-        }
-      }
-    ],
-    "suggested_syndromes": [
-      {
-        "syndrome": {
-          "syndrome_name": "Noonan Syndrome",
-          "omim_id": null,
-          "omim_ids": [
-            163950,
-            609942,
-            610733,
-            611553,
-            613706,
-            163950,
-            613224,
-            605275,
-            615355,
-            616559,
-            616564
+  "source": "Phenobot",
+  "case_id": "123",
+  "user_selected": {
+    "syndromes": [],
+    "features": {
+      "rejected": [],
+      "accepted": [
+        {
+          "hpo_id": "HP:0003155",
+          "algo_source": [
+            "feature_search"
           ],
-          "omim_ps_id": "PS163950",
-          "is_group": true,
-          "app_valid": 1
+          "synonyms": "Elevated alkaline phosphatase;Greatly elevated alkaline phosphatase;High serum alkaline phosphatase;Hyperphosphatasemia;Hyperphosphatasia;Increased alkaline phosphatase;Increased serum alkaline phosphatase",
+          "name": "Elevated alkaline phosphatase"
         },
-        "gestalt_score": 0.500829663,
-        "feature_score": 0.5666834317
-      },
-      {
-        "syndrome": {
-          "syndrome_name": "Costello Syndrome; CSTLO",
-          "omim_id": "218040",
-          "omim_ids": [
-
+        {
+          "hpo_id": "HP:0001249",
+          "algo_source": [
+            "feature_search"
           ],
-          "omim_ps_id": null,
-          "is_group": false,
-          "app_valid": 1
+          "synonyms": "Dull intelligence;Intellectual disability;Low intelligence;Mental deficiency;Mental retardation;Mental retardation, nonspecific;Mental-retardation;Nonprogressive intellectual disability;Nonprogressive mental retardation;Poor school performance",
+          "name": "Intellectual disability"
         },
-        "gestalt_score": 0.197606809,
-        "feature_score": 0.6036102249
-      }
-    ],
-    "dismissed_syndromes": [],
-    "suggested_genes": [
-      {
-        "gene_name": "PTPN11",
-        "omim_id": "176876"
-      },
-      {
-        "gene_name": "CHRNG",
-        "omim_id": "100730"
-      }
-    ],
-    "selected_genes": [],
-    "algo_version": "19.1.1",
-    "lab_info": {
-      "lab_id": 10000000,
-      "lab_name": "",
-      "lab_contact": "Tzung-Chien",
-      "lab_address1": "Berlin",
-      "lab_address2": "",
-      "lab_city": "Berlin",
-      "lab_state": "",
-      "lab_country": "Germany",
-      "lab_zip_code": "",
-      "lab_phone": "123456789",
-      "lab_fax": "",
-      "lab_email": "la60312@gmail.com",
-      "lab_web": "http://www.charite.de",
-      "created_at": "2018-11-15 13:44:09",
-      "updated_at": "2019-01-28 13:34:16",
-      "test_types": []
+        {
+          "hpo_id": "HP:0001250",
+          "algo_source": [
+            "feature_search"
+          ],
+          "synonyms": "Epilepsy;Seizure;Seizures",
+          "name": "Seizures"
+        }
+      ]
     },
-    "sample_id": "",
-    "posting_user": {
-      "userDisplayName": "",
-      "userInstitution": "",
-      "userEmail": "",
-      "userPhone": null,
-      "userCountry": "Germany",
-      "userState": null
-    },
-    "team": null
+    "genes": []
   },
-  "lab_id": 1000000000,
-  "documents": [
-    {
-      "document_name": "1.vcf.gz",
-      "is_vcf": 1
-    }
-  ]
+  "suggested": {
+    "syndromes": [
+      {
+        "omim_ids": [
+          239300,
+          615716,
+          614749,
+          614207,
+          616025
+        ],
+        "title": "Hyperphosphatasia with Mental Retardation Syndrome",
+        "algo_source": "full_gestalt",
+        "gestalt_score": 0.9392172416,
+        "score": 0.9392172416,
+        "omim_id": null,
+        "feature_score": 0,
+        "omim_ps_id": "PS239300"
+      },
+      {
+        "omim_ids": [
+          616331,
+          268310,
+          180700
+        ],
+        "title": "Robinow Syndrome",
+        "algo_source": "full_gestalt",
+        "gestalt_score": 0.4144802601,
+        "score": 0.4144802601,
+        "omim_id": null,
+        "feature_score": 0,
+        "omim_ps_id": "PS268310"
+      },
+      {
+        "omim_ids": [],
+        "title": "CHARGE Syndrome",
+        "algo_source": "full_gestalt",
+        "gestalt_score": 0.402812439,
+        "score": 0.402812439,
+        "omim_id": 214800,
+        "feature_score": 0,
+        "omim_ps_id": null
+      }
+    ],
+    "features": [
+      {
+        "hpo_id": "HP:0100543",
+        "algo_source": "full_gestalt",
+        "synonyms": [
+          "Abnormality of cognition",
+          "Cognitive abnormality",
+          "Cognitive defects",
+          "Cognitive deficits",
+          "Cognitive impairment",
+          "Intellectual impairment",
+          "Mental impairment"
+        ],
+        "score": 0.3,
+        "name": "Cognitive impairment"
+      },
+      {
+        "hpo_id": "HP:0000316",
+        "algo_source": "full_gestalt",
+        "synonyms": [
+          "Excessive orbital separation",
+          "Increased distance between eye sockets",
+          "Increased distance between eyes",
+          "Increased interpupillary distance",
+          "Ocular hypertelorism",
+          "Wide-set eyes",
+          "Widely spaced eyes",
+          "Widened interpupillary distance"
+        ],
+        "score": 0.2833333333,
+        "name": "Hypertelorism"
+      },
+      {
+        "hpo_id": "HP:0000486",
+        "algo_source": "full_gestalt",
+        "synonyms": [
+          "Cross-eyed",
+          "Heterotropia",
+          "Squint",
+          "Squint eyes"
+        ],
+        "score": 0.2777777778,
+        "name": "Strabismus"
+      }
+    ],
+    "genes": [
+      {
+        "algo_source": "full_gestalt",
+        "score": "0.60000",
+        "symbol": "PIGW",
+        "omim_id": 610275
+      },
+      {
+        "algo_source": "full_gestalt",
+        "score": "0.53306",
+        "symbol": "PGAP3",
+        "omim_id": 611801
+      },
+      {
+        "algo_source": "full_gestalt",
+        "score": "0.47367",
+        "symbol": "PGAP2",
+        "omim_id": 615187
+      }
+    ]
+  },
+  "algo_version": "19.1.1",
+  "lab_info": {
+    "lab_contact": "Your name",
+    "lab_phone": "",
+    "lab_address2": "",
+    "lab_address1": "Address",
+    "lab_id": 0,
+    "lab_zip_code": "zip code",
+    "lab_state": "",
+    "lab_name": "Lab Name",
+    "lab_city": "",
+    "lab_email": "Your email",
+    "lab_country": "Germany"
+  },
+  "sample_id": "",
+  "posting_user": {
+    "userDisplayName": "",
+    "userInstitution": "",
+    "userEmail": "",
+    "userPhone": null,
+    "userCountry": "Germany",
+    "userState": null
+  }
 }
 
 ```
