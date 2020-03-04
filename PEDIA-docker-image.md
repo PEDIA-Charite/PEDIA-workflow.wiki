@@ -11,7 +11,7 @@ MD5Sum: 4a58ea6f1d36454f5cbf000eedf5de92
 
 ### Sample data
 There is a demo sample in data/tests/124.json and data/tests/124.vcf.gz. You could use the following command to test it.
-* data/tests/124.json is the file you will receive from PhenoBot. **Please add case_id: xxx in JSON data before running PEDIA.**
+* data/tests/124.json is the file you will receive from PhenoBot. You could find the file in docker image and also here in the repo [124.json](https://github.com/PEDIA-Charite/PEDIA-workflow/blob/master/tests/data/cases/124.json). **Please add case_id: xxx in JSON data before running PEDIA.** 
 * data/tests/124.vcf.gz is the VCF file. **Please use hg19 or GRCh37 for the reference genome.**
 
 ## Structure
@@ -28,19 +28,20 @@ There is a demo sample in data/tests/124.json and data/tests/124.vcf.gz. You cou
 * `--phenobot-format` (Please remember to use this flag if your data is from PhenoBot)
 
 ```
-docker run -i -t -v /data2/project/data:/app/data la60312/pedia -s data/tests/124.json -v data/tests/124.vcf.gz -o data/output --phenobot-format
+# /data2/project/pedia/data is the location of your metadata
+docker run -i -t -v /data2/project/pedia/data:/app/data la60312/pedia -s data/tests/124.json -v data/tests/124.vcf.gz -o data/output --phenobot-format
 ```
 
 **Help**
 ```
-docker run -i -t -v /data2/project/pedia8/data:/app/data la60312/pedia
+docker run -i -t -v /data2/project/pedia/data:/app/data la60312/pedia
 ```
 
 **Console mode**
 
 You could also use the following command to enter the console to have better understanding about the structure.
 ```
-docker run -i -t -v /data2/project/pedia8/data:/app/data --entrypoint /bin/bash la60312/pedia
+docker run -i -t -v /data2/project/pedia/data:/app/data --entrypoint /bin/bash la60312/pedia
 ```
 
 ## Results
