@@ -238,7 +238,7 @@ for the second time and the VCF file is the same. The annotation
 process will be skipped, then the whole process will be done in 
 3 minutes.
 ```
-https://pedia-study.org/api/patients
+https://pedia-study.org/api/vcf_file
 
 # Header
 Authorization: Bearer {token you received}
